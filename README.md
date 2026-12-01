@@ -1,3 +1,6 @@
+
+INSTRUCOES DA ATIVIDADE DISCIPLINAR, CASO NAO SEJA DOCENTE, POR GENTILEZA IGNORAR.
+
 # Baozi Store API
 
 API REST desenvolvida em Java com Spring Boot para o estudo de caso da Baozi Store. O projeto permite cadastrar e consultar clientes, produtos e pedidos, além de excluir registros, conforme os requisitos da atividade prática de Desenvolvimento Web Back-End.
@@ -165,16 +168,6 @@ Todos os endpoints recebem ou retornam JSON quando aplicável.
 - Pedido exige cliente existente, produto existente e quantidade maior ou igual a 1.
 - Um cliente ou produto vinculado a um pedido não pode ser excluído antes da exclusão do pedido. Nessa situação, a API responde com HTTP 409 (Conflict).
 - Consultas de IDs inexistentes retornam HTTP 404 (Not Found).
-
-## 7. Publicar no GitHub
-
-Crie um repositório vazio no GitHub, por exemplo `baozi-store-api`. Depois, abra o terminal na pasta do projeto e execute (substituindo a URL pela URL do seu repositório):
-
-```bash
-git init
-git add .
-git commit -m "Adiciona API REST da Baozi Store"
-git branch -M main
 git remote add origin https://github.com/SEU_USUARIO/baozi-store-api.git
 git push -u origin main
 ```
